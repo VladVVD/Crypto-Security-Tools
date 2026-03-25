@@ -19,7 +19,7 @@ To prevent accidental execution and ensure safe research, this script incorporat
 ## Installation
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/VladVVD/Crypto-Security-Tools.git](https://github.com/VladVVD/Crypto-Security-Tools.git)
+   git clone https://github.com/VladVVD/Crypto-Security-Tools.git
    cd Crypto-Security-Tools
    ```
    
@@ -53,3 +53,18 @@ Technical Details
 Encryption Standard: symmetric encryption built on top of AES in CBC mode with a 128-bit key (via Python's cryptography.fernet).
 
 Key Management: In this PoC, the symmetric key is stored locally as a hidden file. Note: In real-world threats, this symmetric key would be encrypted with an asymmetric public key (e.g., RSA) embedded in the malware payload.
+
+---
+
+## Tool 2: Caesar Cipher Toolkit
+A command-line utility demonstrating classical cryptography. This tool implements the Caesar cipher (shift cipher) and includes an automated brute-force module for cryptanalysis.
+
+### Features
+* **Case-Preserving:** Accurately shifts both uppercase and lowercase letters while ignoring numbers and punctuation.
+* **Brute-Force Module:** Automatically iterates through all 26 possible shifts to crack an intercepted ciphertext without knowing the key.
+* **Session Memory:** Temporarily saves the last encrypted/decrypted string during the session for rapid testing.
+
+### Usage
+Run the script interactively:
+```bash
+python Caesar_Cipher_Tool.py
